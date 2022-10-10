@@ -28,6 +28,6 @@ wordcloud.WordCloud(width=xx,height=xx,background_color='white',max_words=xx)
 
 ## Project 4
 
- <span style="color: green"> Some green text </span>
++ this will be highlighted in green
 
 
