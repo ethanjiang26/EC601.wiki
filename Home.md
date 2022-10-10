@@ -28,6 +28,8 @@ wordcloud.WordCloud(width=xx,height=xx,background_color='white',max_words=xx)
 
 ## Project 4
 
+```diff
 + this will be highlighted in green
+- this will be highlighted in red
 
 
