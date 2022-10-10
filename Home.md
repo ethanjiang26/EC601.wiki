@@ -2,7 +2,7 @@
 
 ## Project 1
 
-### This project is a research project, so there is no wiki for it.
+This project is a research project, so there is no wiki for it.
 
 ## Project 2
 
