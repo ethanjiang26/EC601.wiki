@@ -10,17 +10,17 @@
 
 #### Twitter API: In this work, I use tweepy to get account information and tweets from twitter server.
 
-API to get account information: tweepy.Client.get_user(username='xxxxxx')
+ + API to get account information: tweepy.Client.get_user(username='xxxxxx')
 
-API to get tweets: tweepy.Client.get_users_tweets(id=user_id)
+ + API to get tweets: tweepy.Client.get_users_tweets(id=user_id)
 
 #### Botometer API: I use botometer_python library
 
-API to get bot scores from Botometer: botometer.check_account('xxxxxx')
+ + API to get bot scores from Botometer: botometer.check_account('xxxxxx')
 
 #### API to get keywords and generate word cloud image
 
-wordcloud.WordCloud(width=xx,height=xx,background_color='white',max_words=xx)
+ + wordcloud.WordCloud(width=xx,height=xx,background_color='white',max_words=xx)
 
 ### Design decisions
 
